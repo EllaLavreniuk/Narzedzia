@@ -41,6 +41,7 @@ npm run test:coverage
 ### Manualne Testowanie API
 
 Możesz używać narzędzi takich jak:
+
 - **curl** (linia komend)
 - **Postman** (GUI)
 - **Thunder Client** (VS Code)
@@ -74,12 +75,12 @@ curl http://localhost:3000/api/health
 
 ## Rozwiązywanie Problemów
 
-| Problem | Rozwiązanie |
-|---------|-------------|
-| Port 3000 zajęty | Zmień PORT: `PORT=4000 npm start` |
-| node_modules nie znalezione | Uruchom `npm install` |
-| Testy się nie uruchamiają | Upewnij się, że Node.js v14+ jest zainstalowany |
-| Docker error | Sprawdź czy Docker Desktop jest uruchomiony |
+| Problem                     | Rozwiązanie                                     |
+| --------------------------- | ----------------------------------------------- |
+| Port 3000 zajęty            | Zmień PORT: `PORT=4000 npm start`               |
+| node_modules nie znalezione | Uruchom `npm install`                           |
+| Testy się nie uruchamiają   | Upewnij się, że Node.js v14+ jest zainstalowany |
+| Docker error                | Sprawdź czy Docker Desktop jest uruchomiony     |
 
 ## Struktura Danych
 

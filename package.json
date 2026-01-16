@@ -11,7 +11,13 @@
     "test:coverage": "jest --coverage",
     "lint": "echo 'Linting...' && exit 0"
   },
-  "keywords": ["task", "manager", "api", "crud", "rest"],
+  "keywords": [
+    "task",
+    "manager",
+    "api",
+    "crud",
+    "rest"
+  ],
   "author": "Aplikacja Edukacyjna",
   "license": "MIT",
   "dependencies": {

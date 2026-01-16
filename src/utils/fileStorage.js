@@ -1,7 +1,7 @@
-const fs = require('fs');
-const path = require('path');
+const fs = require("fs");
+const path = require("path");
 
-const DATA_FILE = path.join(__dirname, '..', '..', 'data', 'tasks.json');
+const DATA_FILE = path.join(__dirname, "..", "..", "data", "tasks.json");
 
 const ensureDataFile = () => {
   const dataDir = path.dirname(DATA_FILE);
@@ -15,8 +15,8 @@ const ensureDataFile = () => {
 
 const readTasks = () => {
   ensureDataFile();
-  const data = fs.readFileSync(DATA_FILE, 'utf8');
-  return JSON.parse(data || '[]');
+  const data = fs.readFileSync(DATA_FILE, "utf8");
+  return JSON.parse(data || "[]");
 };
 
 const writeTasks = (tasks) => {
@@ -27,5 +27,5 @@ const writeTasks = (tasks) => {
 module.exports = {
   readTasks,
   writeTasks,
-  ensureDataFile
+  ensureDataFile,
 };

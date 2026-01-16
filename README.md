@@ -5,6 +5,7 @@ Prosta aplikacja webowa implementująca REST API do zarządzania zadaniami. Proj
 ## 📋 Opis Projektu
 
 **Task Manager API** to aplikacja oparta na Node.js/Express, która umożliwia:
+
 - Tworzenie nowych zadań (CREATE)
 - Odczytywanie zadań (READ)
 - Aktualizowanie zadań (UPDATE)
@@ -15,12 +16,14 @@ Aplikacja wykorzystuje plik JSON do przechowywania danych, co czyni ją łatwą 
 ## 🛠️ Użyte Narzędzia i Ich Rola
 
 ### 1. **Git - System Kontroli Wersji**
+
 - **Do czego służy:** Git pozwala na śledzenie zmian w kodzie, zarządzanie wersjami i współpracę zespołową
 - **Implementacja:** Projekt zawiera pełną historię 10+ commitów z sensownymi komunikatami
 - **Dostęp:** Repozytorium dostępne na GitHub
 - **Znaczenie:** Umożliwia powrót do poprzednich wersji, śledzenie autora zmian i łatwe rozwiązywanie konfliktów
 
 ### 2. **npm - Menedżer Zależności**
+
 - **Do czego służy:** npm zarządza wszystkimi zewnętrznymi bibliotekami i zależnościami projektu
 - **Implementacja:** `package.json` zawiera definicje wszystkich zależności
 - **Zainstalowane pakiety:**
@@ -30,6 +33,7 @@ Aplikacja wykorzystuje plik JSON do przechowywania danych, co czyni ją łatwą 
 - **Znaczenie:** Umożliwia łatwe przenoszenie projektu na inne maszyny - wystarczy `npm install`
 
 ### 3. **npm Scripts - Automatyzacja**
+
 - **Do czego służy:** Automatyzuje zadania takie jak uruchamianie, testowanie i budowanie
 - **Dostępne komendy:**
   - `npm start` - uruchomienie serwera w produkcji
@@ -40,6 +44,7 @@ Aplikacja wykorzystuje plik JSON do przechowywania danych, co czyni ją łatwą 
 - **Znaczenie:** Standaryzuje sposób uruchamiania zadań w projekcie
 
 ### 4. **Jest - Framework Testowania**
+
 - **Do czego służy:** Automatyczne testowanie kodu w celu weryfikacji poprawności
 - **Testy w projekcie:**
   - `tests/app.test.js` - test zdrowia aplikacji
@@ -48,6 +53,7 @@ Aplikacja wykorzystuje plik JSON do przechowywania danych, co czyni ją łatwą 
 - **Znaczenie:** Zapobiega regresji, umożliwia bezpieczne refaktoryzowanie
 
 ### 5. **Dokumentacja (README.md)**
+
 - **Do czego służy:** Komunikuje cel projektu, sposób uruchomienia i testowania
 - **Zawiera:** Instrukcje instalacji, uruchamiania, testowania i opis architektury
 - **Znaczenie:** Umożliwia innym programistom zrozumienie i uruchomienie projektu
@@ -98,23 +104,27 @@ Projekt następuje architekturze warstwowej:
 ## 🚀 Instalacja i Uruchomienie
 
 ### Wymagania Wstępne
-- Node.js v14+ 
+
+- Node.js v14+
 - npm v6+
 
 ### Kroki Instalacji
 
 1. **Klonowanie repozytorium**
+
 ```bash
 git clone <URL-repozytorium>
 cd narzedzia
 ```
 
 2. **Instalacja zależności**
+
 ```bash
 npm install
 ```
 
 3. **Uruchomienie serwera**
+
 ```bash
 npm start
 ```
@@ -137,6 +147,7 @@ npm run test:coverage
 ## 📡 API Endpoints
 
 ### 1. Create Task (POST)
+
 ```bash
 POST /api/tasks
 Content-Type: application/json
@@ -157,6 +168,7 @@ Odpowiedź: 201 Created
 ```
 
 ### 2. Get All Tasks (GET)
+
 ```bash
 GET /api/tasks
 
@@ -168,6 +180,7 @@ Odpowiedź: 200 OK
 ```
 
 ### 3. Get Task by ID (GET)
+
 ```bash
 GET /api/tasks/1
 
@@ -181,6 +194,7 @@ Odpowiedź: 200 OK
 ```
 
 ### 4. Update Task (PUT)
+
 ```bash
 PUT /api/tasks/1
 Content-Type: application/json
@@ -194,6 +208,7 @@ Odpowiedź: 200 OK
 ```
 
 ### 5. Delete Task (DELETE)
+
 ```bash
 DELETE /api/tasks/1
 
@@ -205,6 +220,7 @@ Odpowiedź: 200 OK
 ```
 
 ### 6. Health Check (GET)
+
 ```bash
 GET /api/health
 
@@ -250,6 +266,7 @@ Projekt zawiera co najmniej 10 commitów z sensownymi komunikatami:
 ## 🔍 Sprawdzenie Jakości Kodu
 
 Projekt spełnia wszystkie wymagania:
+
 - ✅ Funkcjonalność biznesowa: CRUD dla zadań
 - ✅ System kontroli wersji: Git + GitHub
 - ✅ Menedżer zależności: npm

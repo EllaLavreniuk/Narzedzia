@@ -1,8 +1,8 @@
 module.exports = {
-  testEnvironment: 'node',
-  testMatch: ['**/tests/**/*.test.js'],
-  collectCoverageFrom: ['src/**/*.js'],
-  coverageDirectory: 'coverage',
+  testEnvironment: "node",
+  testMatch: ["**/tests/**/*.test.js"],
+  collectCoverageFrom: ["src/**/*.js"],
+  coverageDirectory: "coverage",
   verbose: true,
-  bail: false
+  bail: false,
 };
