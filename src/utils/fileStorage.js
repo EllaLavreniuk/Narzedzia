@@ -14,14 +14,23 @@ const ensureDataFile = () => {
 };
 
 const readTasks = () => {
-  ensureDataFile();
-  const data = fs.readFileSync(DATA_FILE, "utf8");
-  return JSON.parse(data || "[]");
+  try {
+    ensureDataFile();
+    const data = fs.readFileSync(DATA_FILE, "utf8");
+    return JSON.parse(data || "[]");
+  } catch (error) {
+    console.error("Error reading tasks:", error);
+    return [];
+  }
 };
 
 const writeTasks = (tasks) => {
-  ensureDataFile();
-  fs.writeFileSync(DATA_FILE, JSON.stringify(tasks, null, 2));
+  try {
+    ensureDataFile();
+    fs.writeFileSync(DATA_FILE, JSON.stringify(tasks, null, 2));
+  } catch (error) {
+    console.error("Error writing tasks:", error);
+  }
 };
 
 module.exports = {

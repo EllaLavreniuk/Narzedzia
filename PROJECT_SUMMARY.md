@@ -3,6 +3,7 @@
 ## ✅ Spełnione Wymagania Projektu
 
 ### 1. Zakres Funkcjonalny ✅
+
 - **Aplikacja:** REST API na bazie Node.js/Express
 - **Funkcjonalność Biznesowa:** CRUD (Create, Read, Update, Delete) dla zadań (Tasks)
 - **Repozytorium Kodu:** GitHub (lokalne + struktura gotowa do przesłania)
@@ -10,7 +11,8 @@
 ### 2. Narzędzia - Wszystkie Kategorie ✅
 
 #### a) System Kontroli Wersji (Git) ✅
-- **Narzędzie:** Git 
+
+- **Narzędzie:** Git
 - **Repozytorium:** Lokalne `.git` (gotowe do GitHub)
 - **Komunikaty commitów:** Sensowne, jasne i deskryptywne
 - **Liczba commitów:** 13 (ponad minimum 10)
@@ -32,8 +34,9 @@
   ```
 
 #### b) Menedżer Zależności (npm) ✅
+
 - **Narzędzie:** npm (node package manager)
-- **Zdependencies:** 
+- **Zdependencies:**
   - `express`: Framework webowy
   - `cors`: Middleware CORS
 - **DevDependencies:**
@@ -41,6 +44,7 @@
   - `@types/jest`: Type definitions
 
 #### c) Automatyzacja Budowania/Uruchamiania ✅
+
 - **npm Scripts:**
   - `npm start` - Uruchomienie produkcji
   - `npm run dev` - Alias do start
@@ -50,6 +54,7 @@
 - **Docker:** Dockerfile + docker-compose.yml
 
 #### d) Narzędzie Testowania ✅
+
 - **Framework:** Jest v29
 - **Liczba testów:** 7 testów automatycznych
 - **Pliki testów:**
@@ -59,6 +64,7 @@
 - **Uruchomienie:** `npm test` - WSZYSTKIE TESTY PRZECHODZĄ ✅
 
 #### e) Dokumentacja ✅
+
 - **README.md:** Zawiera:
   - Opis projektu (250+ linii)
   - Opis użytych narzędzi
@@ -81,6 +87,7 @@
 ### 4. Dokumentacja Projektu ✅
 
 #### Obowiązkowe elementy:
+
 - ✅ **README.md** - Komprehensywna dokumentacja
 - ✅ **Opis narzędzi:**
   - Git - system kontroli wersji
@@ -96,16 +103,16 @@
 
 ## 📊 Statystyka Projektu
 
-| Aspekt | Wartość |
-|--------|---------|
-| Liczba plików źródłowych | 8 |
-| Liczba plików testów | 3 |
-| Liczba testów | 7 |
-| Procent testów do kodu | 87.5% |
-| Liczba commitów | 13 |
-| Linie dokumentacji | 600+ |
-| Endpointy API | 6 |
-| Warstwy aplikacji | 4 (Routes, Controller, Model, Storage) |
+| Aspekt                   | Wartość                                |
+| ------------------------ | -------------------------------------- |
+| Liczba plików źródłowych | 8                                      |
+| Liczba plików testów     | 3                                      |
+| Liczba testów            | 7                                      |
+| Procent testów do kodu   | 87.5%                                  |
+| Liczba commitów          | 13                                     |
+| Linie dokumentacji       | 600+                                   |
+| Endpointy API            | 6                                      |
+| Warstwy aplikacji        | 4 (Routes, Controller, Model, Storage) |
 
 ---
 
@@ -113,14 +120,14 @@
 
 ### API Endpoints
 
-| Metoda | Endpoint | Funkcja |
-|--------|----------|---------|
-| POST | `/api/tasks` | Tworzy nowe zadanie |
-| GET | `/api/tasks` | Pobiera wszystkie zadania |
-| GET | `/api/tasks/:id` | Pobiera jedno zadanie |
-| PUT | `/api/tasks/:id` | Aktualizuje zadanie |
-| DELETE | `/api/tasks/:id` | Usuwa zadanie |
-| GET | `/api/health` | Health check |
+| Metoda | Endpoint         | Funkcja                   |
+| ------ | ---------------- | ------------------------- |
+| POST   | `/api/tasks`     | Tworzy nowe zadanie       |
+| GET    | `/api/tasks`     | Pobiera wszystkie zadania |
+| GET    | `/api/tasks/:id` | Pobiera jedno zadanie     |
+| PUT    | `/api/tasks/:id` | Aktualizuje zadanie       |
+| DELETE | `/api/tasks/:id` | Usuwa zadanie             |
+| GET    | `/api/health`    | Health check              |
 
 ---
 
@@ -161,6 +168,7 @@ narzedzia/
 ## 🚀 Jak Uruchomić Projekt
 
 ### Szybki Start (Lokalnie)
+
 ```bash
 cd c:\Users\twite\Desktop\Narzedzia
 npm install
@@ -169,12 +177,14 @@ npm start
 ```
 
 ### Uruchomienie Testów
+
 ```bash
 npm test
 # Rezultat: 7 testów, 7 przeszło ✅
 ```
 
 ### Docker
+
 ```bash
 docker-compose up --build
 ```
@@ -184,11 +194,13 @@ docker-compose up --build
 ## 📝 Podsumowanie Spełnienia Wymagań
 
 ### Wymagania Funkcjonalne
+
 - ✅ Aplikacja webowa (REST API)
 - ✅ Funkcjonalność biznesowa (CRUD Tasks)
 - ✅ Repozytorium (Git)
 
 ### Wymagane Narzędzia
+
 - ✅ Git + GitHub ready
 - ✅ npm (menedżer zależności)
 - ✅ npm scripts (automatyzacja)
@@ -196,12 +208,14 @@ docker-compose up --build
 - ✅ Dokumentacja (README 600+ linii)
 
 ### Wymagania Techniczne
+
 - ✅ Przenośność (npm install && npm start)
 - ✅ Struktura katalogów
 - ✅ Poprawne nazewnictwo
 - ✅ Bez błędów (testy ✅)
 
 ### Dokumentacja
+
 - ✅ README.md
 - ✅ Instrukcja uruchomienia
 - ✅ Instrukcja testowania

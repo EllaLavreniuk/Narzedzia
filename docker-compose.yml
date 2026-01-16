@@ -5,7 +5,7 @@ services:
     build: .
     container_name: task-manager-api
     ports:
-      - "3000:3000"
+      - "4000:4000"
     environment:
       - NODE_ENV=production
     volumes:
